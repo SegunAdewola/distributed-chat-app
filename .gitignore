@@ -1,0 +1,39 @@
+# Build outputs
+**/target/
+**/*.class
+**/*.jar
+**/*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Deployment state and live config (generated at runtime)
+**/.deploy_state
+**/.client_instance_state
+scripts/config.env
+scripts/lib/config.env
+
+# Test result artifacts
+results/
+*.jtl
+
+# Credentials
+*.pem
+*.key
+
+# Python cache
+__pycache__/
+.mypy_cache/
+*.pyc
